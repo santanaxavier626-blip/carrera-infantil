@@ -1,4 +1,7 @@
-# BloodStrike Internal Cheat
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4db4423c-c209-4c0d-b58a-82243d2cabcd" /># BloodStrike Internal Cheat
+![Menu Preview](<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/551dac72-e6b2-4f6a-a1ed-1401c3852914" />
+)
+
 Free and open-source internal cheat for BloodStrike (PC), written in C++, working on Windows.
 免费 dan open-source internal cheat untuk BloodStrike, dibuat dengan C++ untuk Windows.
 
